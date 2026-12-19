@@ -1,0 +1,496 @@
+[
+  {
+    "name": "Ayasofya Camii (Hagia Sophia)",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "An iconic structure located in Sultanahmet, notable for its dome and historical architecture..",
+    "images": [
+      "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "lat": 41.0086,
+      "lng": 28.9802
+    },
+    "openingHours": "09:00 - 19:00",
+    "ticketPrice": 25
+  },
+  {
+    "name": "Galata Tower",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "A medieval tower offering views of Istanbul's historic skyline and the Bosphorus..",
+    "images": [
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "lat": 41.0256,
+      "lng": 28.9741
+    },
+    "openingHours": "08:30 - 22:00",
+    "ticketPrice": 25
+  },
+  {
+    "name": "Topkapı palace",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "Courtyards overlooking the Bosphorus and the Golden Horn, collections, and a historic palace structure..",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmrspbD3mQiTdvkXja5jfhohEoVkxhGAj61Dz9RPIrw&s=10"
+    ],
+    "location": {
+      "lat": 41.0115,
+      "lng": 28.9833
+    },
+    "openingHours": "09:00 - 17:00",
+    "ticketPrice": 30
+  },
+  {
+    "name": "Yerebatan Sarnıcı",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "The historic underground cistern, known for its columned galleries and dim lighting..",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv1ky7yB4UCUvz1H1qtFNXkRgWy4qc8UX3t3aehp4sxQ&s"
+    ],
+    "location": {
+      "lat": 41.0084,
+      "lng": 28.9779
+    },
+    "openingHours": "09:00 - 18:30",
+    "ticketPrice": 20
+  },
+  {
+    "name": "Kadıköy Market & Coastal Line",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "Street food, bazaar culture, and coastal walking routes on the Anatolian side of Istanbul..",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV49YBwQ-8oXs0nwOUB96tY6A0PVU4XM4Hg0wu5u9f1A&s=10"
+    ],
+    "location": {
+      "lat": 40.9909,
+      "lng": 29.0292
+    },
+    "openingHours": "09:00 - 21:00",
+    "ticketPrice": 15
+  },
+  {
+    "name": "Anıtkabir",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Monumental mausoleum and museum complex located in Ankara..",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4iRGriSlnzMUisMSoRf1hMLALFbEWhP80usbXr1S0Yw&s=10"
+    ],
+    "location": {
+      "lat": 39.925,
+      "lng": 32.8369
+    },
+    "openingHours": "09:00 - 17:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Konak and Kordon Coast",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "A walk along the Aegean coast with sunset views and the coastal strip..",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIXow41QSpafZBibwRkJofNLvSLXPetu7RvF8qVS2vNw&s=10"
+    ],
+    "location": {
+      "lat": 38.4189,
+      "lng": 27.1287
+    },
+    "openingHours": "24 saat açık",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Göreme and Cappadocia Valleys",
+    "city": "Nevşehir",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "The region is famous for its fairy chimneys, rock formations, and valley landscapes..",
+    "images": [
+      "https://images.unsplash.com/photo-1641128324972-af3212f0f6bd?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "lat": 38.6431,
+      "lng": 34.8289
+    },
+    "openingHours": "08:00 - 19:00",
+    "ticketPrice": 20
+  },
+  {
+    "name": "Old Town and Marina",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Tarihi sokakları, surları ve Akdeniz liman manzarasıyla Antalya merkezi.",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl0tUTTmJG7XZJ3n_JG3RuokPDT9mSx67cQTbAgOSAQQ&s=10"
+    ],
+    "location": {
+      "lat": 36.8841,
+      "lng": 30.7056
+    },
+    "openingHours": "24 saat açık",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Blue Mosque (Sultanahmet Camii)",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Ottoman mosque famous for its six minarets and blue İznik tiles. Free entry; closed to visitors during prayer times.",
+    "images": [],
+    "location": {
+      "lat": 41.0054,
+      "lng": 28.9768
+    },
+    "openingHours": "08:30 - 18:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Grand Bazaar",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "One of the largest covered markets in the world, with more than 4,000 shops selling ceramics, jewelry, textiles and sweets.",
+    "images": [],
+    "location": {
+      "lat": 41.0107,
+      "lng": 28.968
+    },
+    "openingHours": "08:30 - 19:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Dolmabahçe Palace",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "19th-century Ottoman palace on the Bosphorus shore with a huge crystal chandelier hall and formal gardens.",
+    "images": [],
+    "location": {
+      "lat": 41.0392,
+      "lng": 29.0005
+    },
+    "openingHours": "09:00 - 17:00",
+    "ticketPrice": 30
+  },
+  {
+    "name": "Süleymaniye Mosque",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Grand 16th-century mosque designed by Mimar Sinan, with one of the best views over the Golden Horn.",
+    "images": [],
+    "location": {
+      "lat": 41.0162,
+      "lng": 28.9639
+    },
+    "openingHours": "09:00 - 18:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Istanbul Archaeology Museums",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "Three museums in one complex, including the Alexander Sarcophagus and the Museum of the Ancient Orient.",
+    "images": [],
+    "location": {
+      "lat": 41.0117,
+      "lng": 28.9812
+    },
+    "openingHours": "09:00 - 17:00",
+    "ticketPrice": 15
+  },
+  {
+    "name": "Emirgan Park",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "Large Bosphorus-side park known for its tulip festival in April, tea gardens and historic pavilions.",
+    "images": [],
+    "location": {
+      "lat": 41.1066,
+      "lng": 29.056
+    },
+    "openingHours": "06:00 - 22:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Spice Bazaar (Mısır Çarşısı)",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "Historic market in Eminönü for spices, Turkish delight, dried fruits, teas and cheeses.",
+    "images": [],
+    "location": {
+      "lat": 41.0166,
+      "lng": 28.9706
+    },
+    "openingHours": "08:00 - 19:30",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Museum of Anatolian Civilizations",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "Award-winning museum with Paleolithic, Hittite, Phrygian and Urartian collections in a restored Ottoman bazaar.",
+    "images": [],
+    "location": {
+      "lat": 39.9366,
+      "lng": 32.863
+    },
+    "openingHours": "08:30 - 17:30",
+    "ticketPrice": 15
+  },
+  {
+    "name": "Ankara Castle (Hisar)",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Byzantine-era hilltop citadel with narrow streets, craft shops, cafés and views over the old city.",
+    "images": [],
+    "location": {
+      "lat": 39.9408,
+      "lng": 32.8644
+    },
+    "openingHours": "08:30 - 19:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Atakule Tower",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "Observation tower with a revolving restaurant and a panoramic view of the capital.",
+    "images": [],
+    "location": {
+      "lat": 39.8851,
+      "lng": 32.8628
+    },
+    "openingHours": "10:00 - 23:00",
+    "ticketPrice": 10
+  },
+  {
+    "name": "Gençlik Park",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "Central city park with a lake, rowing boats, gardens and an amusement area, popular for evening walks.",
+    "images": [],
+    "location": {
+      "lat": 39.937,
+      "lng": 32.8538
+    },
+    "openingHours": "06:00 - 23:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Temple of Augustus and Rome",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Roman-era temple whose walls carry the Res Gestae, the political testament of Emperor Augustus.",
+    "images": [],
+    "location": {
+      "lat": 39.9432,
+      "lng": 32.8627
+    },
+    "openingHours": "08:30 - 18:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Kemeraltı Bazaar",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "Historic bazaar in Konak with traditional food stalls, coffee houses, small mosques and old inns (hans).",
+    "images": [],
+    "location": {
+      "lat": 38.4189,
+      "lng": 27.1287
+    },
+    "openingHours": "09:00 - 19:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Izmir Clock Tower (Konak Square)",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Ornate 1901 clock tower and symbol of İzmir, standing in the middle of Konak Square.",
+    "images": [],
+    "location": {
+      "lat": 38.4192,
+      "lng": 27.1287
+    },
+    "openingHours": "00:00 - 24:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Ephesus Ancient City",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Large, well-preserved Greco-Roman city near Selçuk with the Library of Celsus and the Great Theatre.",
+    "images": [],
+    "location": {
+      "lat": 37.9411,
+      "lng": 27.3419
+    },
+    "openingHours": "08:00 - 18:00",
+    "ticketPrice": 30
+  },
+  {
+    "name": "Asansör (Historic Elevator)",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Early 20th-century elevator tower in Karataş with a terrace café and views over the İzmir Bay.",
+    "images": [],
+    "location": {
+      "lat": 38.4096,
+      "lng": 27.1183
+    },
+    "openingHours": "08:00 - 22:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Alsancak Kordon",
+    "city": "İzmir",
+    "country": "Türkiye",
+    "category": "Food",
+    "description": "Seafront promenade lined with cafés and restaurants, best at sunset.",
+    "images": [],
+    "location": {
+      "lat": 38.438,
+      "lng": 27.135
+    },
+    "openingHours": "00:00 - 24:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Göreme Open Air Museum",
+    "city": "Nevşehir",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "Rock-cut monasteries and churches with Byzantine frescoes in a UNESCO World Heritage site.",
+    "images": [],
+    "location": {
+      "lat": 38.6431,
+      "lng": 34.8287
+    },
+    "openingHours": "08:00 - 17:00",
+    "ticketPrice": 25
+  },
+  {
+    "name": "Uçhisar Castle",
+    "city": "Nevşehir",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Giant rock castle, the highest point in Cappadocia, with panoramic views of the valleys.",
+    "images": [],
+    "location": {
+      "lat": 38.6317,
+      "lng": 34.8068
+    },
+    "openingHours": "08:00 - 19:00",
+    "ticketPrice": 5
+  },
+  {
+    "name": "Derinkuyu Underground City",
+    "city": "Nevşehir",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Multi-level underground city that once sheltered thousands of people, carved into volcanic rock.",
+    "images": [],
+    "location": {
+      "lat": 38.3736,
+      "lng": 34.7345
+    },
+    "openingHours": "08:00 - 17:00",
+    "ticketPrice": 15
+  },
+  {
+    "name": "Düden Waterfalls",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "Waterfalls in a green park; the Lower Düden Falls drop directly into the Mediterranean.",
+    "images": [],
+    "location": {
+      "lat": 36.9137,
+      "lng": 30.7336
+    },
+    "openingHours": "08:00 - 19:00",
+    "ticketPrice": 5
+  },
+  {
+    "name": "Antalya Museum",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "Museums",
+    "description": "One of the major museums in Turkey, with Roman statues, sarcophagi and Lycian and Pamphylian finds.",
+    "images": [],
+    "location": {
+      "lat": 36.8888,
+      "lng": 30.6806
+    },
+    "openingHours": "08:00 - 17:30",
+    "ticketPrice": 15
+  },
+  {
+    "name": "Hadrian's Gate",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Triumphal arch from 130 AD marking the entrance to the old town of Kaleiçi.",
+    "images": [],
+    "location": {
+      "lat": 36.885,
+      "lng": 30.7076
+    },
+    "openingHours": "00:00 - 24:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Konyaaltı Beach",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "Nature",
+    "description": "Long pebble beach with the Taurus Mountains as a backdrop; promenade with cafés and water sports.",
+    "images": [],
+    "location": {
+      "lat": 36.88,
+      "lng": 30.646
+    },
+    "openingHours": "00:00 - 24:00",
+    "ticketPrice": 0
+  },
+  {
+    "name": "Aspendos Theatre",
+    "city": "Antalya",
+    "country": "Türkiye",
+    "category": "History",
+    "description": "Best-preserved Roman theatre in Anatolia, still used for opera and ballet festivals.",
+    "images": [],
+    "location": {
+      "lat": 36.9393,
+      "lng": 31.1722
+    },
+    "openingHours": "08:00 - 19:00",
+    "ticketPrice": 20
+  }
+]
