@@ -1,46 +1,51 @@
-# TripMate - Backend (Abdallah Omar, 240408932)
+# TripMate
 
-Node.js + Express REST API with MongoDB (Mongoose), JWT authentication and role-based access (user / admin).
+Tourist attractions and trip planner. React (Vite) frontend + Node/Express/MongoDB backend.
 
-## Run
+    tripmate/
+      frontend/   React app            http://localhost:5173
+      backend/    Express REST API     http://localhost:5000/api
+
+## Run it (2 terminals)
+
+**You need:** Node 18+ and a MongoDB (local `mongod` or a free MongoDB Atlas cluster).
+
+**Terminal 1 - backend**
+
+    cd backend
     npm install
-    cp .env.example .env        # set MONGO_URI (local or Atlas) and JWT_SECRET
-    npm run seed                # 34 attractions, 3 curated trips, demo users, admin
-    npm run dev                 # http://localhost:5000/api
+    npm run seed        # 34 attractions, 3 curated trips, demo users, admin
+    npm run dev         # http://localhost:5000/api   (check: /api/health)
 
-Seeded logins: `admin@tripmate.com / Admin123!` (admin) and `elif@example.com / password123` (user).
-Frontend: set `VITE_USE_MOCK=false` and `VITE_API_URL=http://localhost:5000/api` in its `.env`.
+**Terminal 2 - frontend**
 
-## Endpoints (all under /api)
-| Method | Path | Access | Notes |
-|---|---|---|---|
-| POST | /auth/register | public | `{name,email,password}` -> `{token,user}`; role is always `user` |
-| POST | /auth/login | public | `{email,password}` -> `{token,user}` |
-| GET | /auth/me | user | current user |
-| GET | /attractions | public | `?search&city&category&minRating&maxPrice&sort=popular|rating|price` |
-| GET | /attractions/:id | public | |
-| POST / PUT / DELETE | /attractions[/:id] | admin | delete also removes its reviews, favorites and trip stops |
-| POST / DELETE | /attractions/:id/images | admin | Multer upload, field `images` (JPG/PNG/WEBP, 5 MB); DELETE body `{url}` |
-| GET | /reviews?attraction=ID | public | user populated with `name` |
-| POST | /reviews | user | `{attraction,rating(1-5),comment}`; one review per user per attraction (409 otherwise) |
-| PUT / DELETE | /reviews/:id | author or admin | |
-| GET | /trips?curated=true&city= | public | curated / public trips |
-| GET | /trips/mine | user | My Trips |
-| GET | /trips/:id | public if curated/public, else owner/admin | |
-| POST | /trips | user | `{title,city,days:[{dayNumber,stops:[{attraction,time,note}]}]}`; budget computed from ticket prices |
-| PUT / DELETE | /trips/:id | owner or admin | |
-| POST | /trips/:id/copy | user | copy a curated trip into My Trips |
-| GET / PUT | /users/me | user | update name, or password with `{currentPassword, password}` (wrong current password -> 400) |
-| GET | /users/me/stats | user | `{trips, favorites, reviews}` for the profile page |
-| GET | /users/favorites | user | |
-| POST / DELETE | /users/favorites/:attractionId | user | |
-| GET | /users, DELETE /users/:id | admin | |
-| GET | /admin/stats | admin | `{users, attractions, places, trips, reviews}` |
+    cd frontend
+    npm install
+    npm run dev         # http://localhost:5173
 
-Errors are JSON `{ "message": "..." }` (what the frontend's `errorMessage()` reads).
+Both folders already contain a ready `.env` (the backend one uses `mongodb://127.0.0.1:27017/tripmate`).
+Using Atlas? Put your connection string in `backend/.env` as `MONGO_URI`.
+For live weather add your OpenWeatherMap key as `VITE_OPENWEATHER_KEY` in `frontend/.env` (optional).
 
-## Structure
-`src/models` (User, Attraction, Trip, Review) - `src/controllers` - `src/routes/index.js` - `src/middleware` (auth, upload, error) - `src/seed`.
+## Demo logins (created by `npm run seed`)
+| Role  | Email | Password |
+|-------|-------|----------|
+| Admin | admin@tripmate.com | Admin123! |
+| User  | elif@example.com | password123 |
 
-## Security notes
-bcrypt password hashing, JWT with expiry, whitelisted fields on create/update (no role escalation, ratings can't be set directly), string-only checks on login (NoSQL injection), regex escaping in search, helmet, CORS limited to `CLIENT_URL`, rate limit on /auth.
+## No MongoDB yet?
+Set `VITE_USE_MOCK=true` in `frontend/.env` and run only the frontend: it uses built-in demo data
+(log in with any email and a 6+ character password; an email starting with `admin` gets the admin role).
+
+## What was connected between the two
+- Categories are `Museums / History / Nature / Food` on both sides.
+- City filters are built from the attractions in the database (Istanbul, Izmir, Nevsehir, Antalya, ...).
+- Search ignores Turkish letters: `istanbul` finds `Istanbul`, `nevsehir` finds `Nevsehir`.
+- Favorites, profile (name and password), profile stats, admin stats, attraction CRUD, review delete,
+  curated trips (copy, create and edit as admin) all use the backend endpoints.
+- Admin can upload photos (JPG/PNG/WEBP, 5 MB); uploaded files are served by the backend from `/uploads`.
+- An expired or invalid login token sends the user back to the login page.
+
+## Before you deploy
+Change `JWT_SECRET` and the admin password, set `CLIENT_URL` to the real frontend address, and set
+`VITE_API_URL` to the real backend address when building the frontend.
